@@ -3,6 +3,8 @@
 Experimental custom node that behaves like an auto-expanding "Make Image Batch",
 but for ComfyUI `AUDIO`.
 
+<img width="519" height="322" alt="image" src="https://github.com/user-attachments/assets/59a95b60-0790-41ce-b7fc-2b57ad7c7391" />
+
 ## What it does
 
 - Starts with `audio_1`.
